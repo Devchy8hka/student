@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:iconTint="@color/white"
+        android:id="@+id/home"
+        android:icon="@drawable/house" />
+    <item
+        android:id="@+id/chats"
+
+        android:icon="@drawable/chat" />
+    <item
+        android:id="@+id/profile"
+
+        android:icon="@drawable/friends" />
+</menu>
